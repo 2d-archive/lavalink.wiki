@@ -64,14 +64,29 @@ This is the payload you would use.
 
 ## (lavadsp) [Tremolo](https://en.wikipedia.org/wiki/Tremolo)
 
-> Uses amplification to create a shuddering effect, where the volume quickly oscillates.
-> Example: https://en.wikipedia.org/wiki/File:Fuse_Electronics_Tremolo_MK-III_Quick_Demo.ogv
+> Uses amplification to create a shuddering effect, where the volume quickly oscillates.  
+> **Example**: https://en.wikipedia.org/wiki/File:Fuse_Electronics_Tremolo_MK-III_Quick_Demo.ogv
 
 ```js
 {
   "tremolo": {
     "depth": .5, // The effect depth.
     "frequency": 2 // The effect frequency.
+  }
+}
+```
+
+## (lavadsp) Karaoke
+
+> Uses equalization to eliminate part of a band, usually targeting vocals.
+
+```js
+{
+  "karaoke": {
+    "level": 1.0,
+    "monoLevel": 1.0,
+    "filterBand": 220.0,
+    "filterWidth": 100.0
   }
 }
 ```
