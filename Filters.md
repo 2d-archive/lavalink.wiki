@@ -62,9 +62,10 @@ This is the payload you would use.
 }
 ```
 
-## (lavadsp) Tremolo
+## (lavadsp) [Tremolo](https://en.wikipedia.org/wiki/Tremolo)
 
-> [Tremolo](https://en.wikipedia.org/wiki/Tremolo) filter implementation.
+> Uses amplification to create a shuddering effect, where the volume quickly oscillates.
+> Example: https://en.wikipedia.org/wiki/File:Fuse_Electronics_Tremolo_MK-III_Quick_Demo.ogv
 
 ```js
 {
