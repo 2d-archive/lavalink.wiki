@@ -4,7 +4,7 @@ This lavalink repo implements [lavadsp](https://github.com/natanbc/lavadsp) filt
 
 This is the payload you would use.
 
-```json
+```js
 {
   "op": "filters",
   "guildId": "...",
@@ -18,7 +18,7 @@ This is the payload you would use.
 
 `pitch`, `speed`, and `rate` are Floats. Each property has a default of `1.0`
 
-```json
+```js
 {
   ...
   "timescale": {
@@ -33,7 +33,7 @@ This is the payload you would use.
 
 > The equalizer filter works the same as the equalizer **op** within lavalink.
 
-```json
+```js
 {
   ...
   "equalizer": {
@@ -55,17 +55,18 @@ This is the payload you would use.
 
 > Updates the effect volume, with a multiplier ranging from 0 to 5.
 
-```json
+```js
 {
   ...
   "volume": 1.5
 }
+```
 
 ## Tremolo
 
 > [Tremolo](https://en.wikipedia.org/wiki/Tremolo) filter implementation.
 
-```json
+```js
 {
   "tremolo": {
     "depth": .5, // The effect depth.
