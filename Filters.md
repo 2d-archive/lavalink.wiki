@@ -62,7 +62,7 @@ This is the payload you would use.
 }
 ```
 
-## Tremolo
+## (lavadsp) Tremolo
 
 > [Tremolo](https://en.wikipedia.org/wiki/Tremolo) filter implementation.
 
